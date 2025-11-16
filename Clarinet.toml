@@ -1,12 +1,12 @@
 [project]
-name = "temp-medical"
+name = "medical-practice-marketing-services"
 description = ""
 authors = []
 telemetry = true
 cache_dir = "./.cache"
 
-# [contracts.counter]
-# path = "contracts/counter.clar"
+[contracts.practice-marketing]
+path = "contracts/practice-marketing.clar"
 
 [repl.analysis]
 passes = ["check_checker"]
